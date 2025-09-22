@@ -1,0 +1,46 @@
+/* Estilo geral do corpo da página */
+body {
+  font-family: Arial, sans-serif;
+  display: flex; /* Transforma o body em um container flexível */
+  flex-direction: column; /* Organiza os itens em coluna (um abaixo do outro) */
+  min-height: 100vh; /* Garante que o body tenha no mínimo a altura total da tela */
+}
+/* Estilo do Título Principal */
+/* Estilo do Título Principal */
+h1 {
+  color: #8B4513; /* Um tom de marrom para combinar com chocolate */
+  font-size: 36px;
+  text-align: center;
+  background-color: #f2f2f2; /* Adiciona uma cor de fundo cinza claro para destacar o rodapé */
+}
+/* Estilo do Parágrafo de Introdução */
+#paragrafo-introducao {
+  color: #555; /* Um cinza escuro */
+  text-align: center;
+}
+/* Estilo dos Subtítulos */
+h2 {
+  color: #D2691E; /* Um tom de laranja/marrom */
+}
+/* Estilo da Lista de Itens */
+.lista-itens {
+  color: #4F4F4F; /* Um cinza um pouco mais claro */
+}
+/* Estilo da Imagem do Bolo de Cenoura */
+.bolo-cenoura {
+  width: 400px; /* Define a largura da imagem */
+  height: auto; /* Mantém a proporção da imagem */
+  position: absolute; /* Permite posicionar a imagem com base no elemento pai mais próximo com position diferente de static, ou no body */
+  top: 150px; /* Distância do topo da página. Ajuste conforme necessário. */
+  right: 200px; /* Distância da direita da página. Ajuste conforme necessário. */
+  border-radius: 100%; /* Arredonda os cantos da imagem */
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.2); /* Adiciona uma sombra para um efeito 3D sutil */
+}
+
+footer {
+  margin-top: auto; /* Empurra o rodapé para o final do container flexível (body) */
+  padding: 20px; /* Adiciona um espaçamento interno para o texto não ficar colado nas bordas */
+  background-color: #f2f2f2; /* Adiciona uma cor de fundo cinza claro para destacar o rodapé */
+  text-align: center; /* Centraliza o texto do rodapé */
+  color: #555; /* Define a cor do texto do rodapé */
+}
